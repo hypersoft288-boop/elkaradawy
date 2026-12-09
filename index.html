@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fruvia Land — Premium Egyptian Sweet Potatoes</title>
 <meta name="description" content="Fruvia Land — GLOBALG.A.P. certified Egyptian exporter of sweet potatoes, carrots, potatoes and artichokes. Graded, packed and cold-chained to importers in Europe and the Gulf.">
-<meta name="theme-color" content="#f6f4ee">
+<meta name="theme-color" content="#f0fdf4">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Fruvia Land"><meta property="og:title" content="Fruvia Land — Fresh Produce from Egypt">
 <link rel="canonical" href="https://fruvialand1.com/">
 <link rel="icon" href="img/mark.webp"><link rel="apple-touch-icon" href="img/mark.webp">
@@ -17,8 +17,8 @@
 <style>
 :root{--bg:#f6f4ee;--card:#fff;--ink:#13241b;--mut:#5c6a62;--line:rgba(19,36,27,.1);--g:#1f4a35;--g2:#2c6a4b;--sage:#e5ebe2;--acc:#d9733b;--sf:'Fraunces',Georgia,serif;--f:'Inter','IBM Plex Sans Arabic','Noto Sans SC',system-ui,sans-serif;--e:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:hidden;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;position:relative;width:100%}
 :lang(ar) body{font-family:'IBM Plex Sans Arabic','Inter',sans-serif}:lang(zh) body{font-family:'Noto Sans SC','Inter',sans-serif}
 h1,h2,h3{margin:0;font-family:var(--sf);font-weight:500;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
 :lang(ar) h1,:lang(ar) h2,:lang(ar) h3{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600;letter-spacing:0;line-height:1.3}
@@ -130,6 +130,7 @@ table{width:100%;border-collapse:collapse;font-size:14.5px}th,td{padding:11px 6p
 .packs{list-style:none;padding:0;margin:0}.packs li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-weight:500}.packs li:last-child{border:0}.packs small{display:block;color:var(--mut);font-weight:400;font-size:13.5px}.packs em{font-style:normal;color:var(--g2);font-weight:600;font-size:14px;text-align:end;white-space:nowrap}
 .months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px}.mo{text-align:center;font-size:12px;color:var(--mut)}.mo i{display:block;height:34px;border-radius:8px;margin-bottom:6px;background:var(--sage)}.mo i.on{background:var(--g2)}
 .season{grid-column:1/-1}.srow{display:grid;grid-template-columns:130px minmax(0,1fr);gap:14px;align-items:center;padding:8px 0}.srow b{font-weight:600;font-size:15px}
+@media(max-width:560px){th,td{padding:9px 3px;font-size:12.5px}th{font-size:11px}.box{padding:20px 14px}}
 @media(max-width:900px){.spg{grid-template-columns:minmax(0,1fr)}.srow{grid-template-columns:minmax(0,1fr)}}
 
 /* markets */
@@ -145,7 +146,7 @@ table{width:100%;border-collapse:collapse;font-size:14.5px}th,td{padding:11px 6p
 .cl a:hover{border-color:var(--g2)}
 .cl i{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--sage);color:var(--g);font-style:normal}.cl i.wa{background:#25d366;color:#fff}
 .cl small{display:block;font-size:12.5px;color:var(--mut)}.cl b{display:block;font-weight:600;direction:ltr;text-align:start}[dir=rtl] .cl b{text-align:end}
-form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3.5vw,38px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+form{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3.5vw,38px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .fld{display:grid;gap:6px}.fld.w{grid-column:1/-1}.fld>label,.fld>span{font-size:14px;font-weight:600}.rq{color:var(--acc)}
 input,textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid rgba(19,36,27,.18);background:#fbfaf7;font:500 16px var(--f);color:var(--ink)}
 textarea{min-height:110px;resize:vertical}input:focus,textarea:focus{outline:none;border-color:var(--g2);background:#fff;box-shadow:0 0 0 4px rgba(44,106,75,.12)}.bad{border-color:#c2512b!important}
@@ -160,6 +161,84 @@ form>.btn{grid-column:1/-1;width:100%;min-height:56px}
 footer{border-top:1px solid var(--line);padding:28px 0 90px;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
 .waf{position:fixed;bottom:20px;inset-inline-end:20px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.6)}
+</style>
+<style>
+/* ===== BOLD THEME ===== */
+:root{--bg:#fff8ee;--ink:#0e2a20;--mut:#5a6a61;--g:#0e3b2c;--g2:#0e3b2c;--acc:#f26b2a;--lime:#d4f27a;--sage:#eaf1df}
+body{background:var(--bg)}
+.b-pri{background:var(--acc);color:#fff}.b-pri:hover{background:#d9561a}
+.kick{color:var(--acc)}
+h1 em,h2 em{color:var(--acc)}
+.nav .brand b{color:var(--g)}
+/* hero dark */
+.hero{background:var(--g);color:#fff8ee;border-radius:0 0 40px 40px;padding-bottom:clamp(50px,6vw,80px)}
+.hero .kick{color:var(--lime)}.hero h1{color:#fff8ee;font-size:clamp(48px,6.4vw,96px);line-height:.98}.hero h1 em{color:var(--acc)}
+.hero .lead{color:rgba(255,248,238,.75)}
+.hero .b-out{border-color:rgba(255,248,238,.35);color:#fff8ee}.hero .b-out:hover{border-color:#fff8ee}
+.hero .trust{border-color:rgba(255,248,238,.15);color:rgba(255,248,238,.8)}.hero .trust svg{color:var(--lime)}
+.hpic{border-radius:28px 140px 28px 28px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.hbadge{background:var(--lime);color:var(--g)}.hbadge i{background:var(--g)}.hbadge b{color:var(--g)}.hbadge span{color:var(--g)}
+.nav:not(.sc) .links a{color:rgba(255,248,238,.75)}.nav:not(.sc) .links a:hover,.nav:not(.sc) .links a.on{color:#fff}
+.nav:not(.sc) .brand b{color:#fff8ee}.nav:not(.sc) .lang>button,.nav:not(.sc) .burger{color:#fff8ee;border-color:rgba(255,248,238,.3)}
+.spin{position:absolute;top:-34px;inset-inline-start:-34px;width:120px;height:120px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:#fff;z-index:2;box-shadow:0 20px 40px -14px rgba(242,107,42,.7)}
+.spin svg{position:absolute;inset:0;animation:rot 18s linear infinite}.spin b{font:600 13px/1.1 var(--f);text-align:center;letter-spacing:.04em}
+@keyframes rot{to{transform:rotate(360deg)}}
+.hpicw{position:relative}
+/* marquee */
+.mq{background:var(--acc);color:#fff;overflow:hidden;margin-top:-1px;padding:18px 0;transform:rotate(-1.2deg);margin-inline:-20px;position:relative;z-index:3}
+.mq .tr{display:flex;width:max-content;gap:40px;animation:mq 32s linear infinite;font:500 clamp(22px,2.4vw,32px)/1 var(--sf);white-space:nowrap}
+:lang(ar) .mq .tr{font-family:inherit;font-weight:700}
+.mq .tr span::after{content:"✦";margin-inline-start:40px;color:var(--lime)}
+.mq .tr{direction:ltr}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* product feature */
+.pc.ft{background:var(--acc);border:0;color:#fff}.pc.ft .ds,.pc.ft dt{color:rgba(255,255,255,.85)}.pc.ft dl div{border-color:rgba(255,255,255,.25)}
+.pc.ft .tag{background:var(--lime);color:var(--g)}.pc.ft .q a{color:#fff}
+.pc{border-radius:26px}.pc h3{color:inherit}
+.also{color:var(--g)}
+/* video lime band */
+.vsec{background:var(--lime);color:var(--g)}.vsec .kick{color:var(--g)}.vsec h2 em{color:var(--acc)}.vsec .lead{color:rgba(14,42,32,.75)}
+.sndbig{background:var(--g);color:#fff}.sndbig i{background:rgba(255,255,255,.15)}
+/* why: numbered dark */
+#why .why div{border-top:2px solid var(--acc)}#why .why svg{color:var(--acc)}
+/* specs dark */
+#specs{background:var(--g);color:#fff8ee;border-radius:40px;margin:0 max(1.5vw,8px)}
+#specs .box{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:#fff8ee}
+#specs th,#specs .mo{color:rgba(255,248,238,.6)}#specs th,#specs td,#specs .packs li{border-color:rgba(255,255,255,.12)}
+#specs .packs small{color:rgba(255,248,238,.6)}#specs .packs em{color:var(--lime)}
+#specs .mo i{background:rgba(255,255,255,.08)}#specs .mo i.on{background:var(--acc)}
+.chipset input:checked+label{background:var(--acc);border-color:var(--acc)}
+.cl i{background:#fde3d4;color:var(--acc)}
+.done{background:var(--g)}
+.gal figcaption{background:var(--lime);color:var(--g)}
+@media(max-width:900px){.hpic{border-radius:24px 80px 24px 24px}.spin{width:96px;height:96px;top:-26px}}
+</style>
+<style>/* THEME A: fresh white & green */
+:root{--bg:#ffffff;--g:#14532d;--g2:#14532d;--acc:#f97316;--lime:#22c55e;--sage:#f0fdf4}
+.hero{background:#f0fdf4!important;color:#14532d!important}
+.hero h1{color:#14532d!important}.hero .lead{color:#5b6660!important}.hero .kick{color:#f97316!important}
+.hero .b-out{color:#14532d!important;border-color:rgba(0,0,0,.2)!important}
+.hero .trust{color:#5b6660!important;border-color:rgba(0,0,0,.1)!important}.hero .trust svg{color:#14532d!important}
+.nav:not(.sc) .links a{color:#5b6660!important}.nav:not(.sc) .brand b{color:#14532d!important}
+.nav:not(.sc) .lang>button,.nav:not(.sc) .burger{color:#14532d!important;border-color:rgba(0,0,0,.15)!important}
+.hbadge{background:#fff!important}
+.vsec{background:#f0fdf4!important}
+#specs{background:#f8fafc!important;color:#14532d!important}#specs .box{background:#fff!important;color:#14532d!important;border-color:rgba(0,0,0,.08)!important}
+#specs th,#specs .mo,#specs .packs small{color:#6b7280!important}#specs th,#specs td,#specs .packs li{border-color:rgba(0,0,0,.08)!important}#specs .mo i{background:#eef0ee!important}#specs .packs em{color:#14532d!important}
+.gal figcaption{background:#fff!important}
+</style>
+<style>/* no orange: green accents only */
+:root{--acc:#16a34a;--lime:#bbf7d0}
+.b-pri{background:#16a34a}.b-pri:hover{background:#15803d}
+.pc.ft{background:#15803d}.pc.ft .tag{background:#dcfce7;color:#14532d}
+.mq{background:#16a34a}.mq .tr span::after{color:#dcfce7}
+.spin{background:#16a34a;box-shadow:0 20px 40px -14px rgba(22,163,74,.6)}
+h1 em,h2 em,.hero h1 em{color:#16a34a!important}
+.cl i{background:#dcfce7;color:#15803d}
+.chipset input:checked+label{background:#16a34a;border-color:#16a34a}
+#specs .mo i.on{background:#16a34a!important}
+.rq{color:#16a34a}
+.hero .kick,.kick{color:#16a34a!important}
 </style>
 </head>
 <body>
@@ -184,9 +263,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
       <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i="t3">Weekly dispatch</span></span>
     </div>
   </div>
-  <div class="hpic rv" style="--d:.1s"><img id="heroImg" alt="Fresh sweet potatoes" fetchpriority="high"><div class="hbadge"><i>GAP</i><span><b>GLOBALG.A.P.</b><span data-i="cert">Certified for export</span></span></div></div>
+  <div class="hpicw rv" style="--d:.1s"><div class="spin" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-size="10.5" font-weight="700" letter-spacing="3.2" fill="#fff"><textPath href="#cp">PRODUCT OF EGYPT · GLOBALG.A.P. · </textPath></text></svg><b>100%<br>Fresh</b></div><div class="hpic"><img id="heroImg" alt="Fresh sweet potatoes" fetchpriority="high"><div class="hbadge"><i>GAP</i><span><b>GLOBALG.A.P.</b><span data-i="cert">Certified for export</span></span></div></div></div>
 </div></section>
 
+<div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
 <section class="sec" id="products" style="padding-top:clamp(40px,5vw,70px)"><div class="wrap">
   <div class="head"><div><span class="kick rv" data-i="p_k">Our products</span><h2 class="rv" data-i="p_t" data-html>Four crops, <em>one standard.</em></h2></div><p class="lead rv" data-i="p_p" style="margin:0">Every lot is graded, packed and documented to the specification of your market.</p></div>
   <div class="pgrid" id="pgrid"></div>
@@ -231,7 +311,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
   </div>
 </div></section>
 
-<section class="sec ct" id="contact" style="padding-top:0"><div class="wrap">
+<section class="sec ct" id="contact"><div class="wrap">
   <div><span class="kick rv" data-i="c_k">Contact</span><h2 class="rv" data-i="c_t" data-html>Request <em>a quote.</em></h2><p class="lead rv" data-i="c_p">Tell us the product, volume and destination. Our export team replies within one business day.</p><div class="cl rv" id="cl"></div></div>
   <form id="form" class="rv" novalidate>
     <div class="fld"><label for="f_name"><span data-i="f_name">Full name</span> <span class="rq">*</span></label><input id="f_name" autocomplete="name" required></div>
@@ -244,7 +324,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
     <div class="fld w"><label for="f_port" data-i="f_port">Destination port</label><input id="f_port"></div>
     <div class="fld w"><label for="f_msg" data-i="f_msg">Notes</label><textarea id="f_msg"></textarea></div>
     <div class="err" id="err" role="alert"></div>
-    <input type="text" id="f_hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-hidden="true">
+    <input type="text" id="f_hp" tabindex="-1" autocomplete="off" style="position:absolute;top:0;left:0;width:1px;height:1px;min-height:0;padding:0;border:0;opacity:0;overflow:hidden;clip:rect(0 0 0 0);pointer-events:none" aria-hidden="true">
     <button class="btn b-pri" type="submit" id="sendBtn" data-i="submit">Send request</button>
     <div class="done" id="done" aria-live="polite"><h3></h3><p></p><div class="row"><a class="btn" style="background:#fff;color:var(--g)" id="viaWa" target="_blank" rel="noopener" data-i="via_wa">Send on WhatsApp</a><a class="btn" style="border-color:rgba(255,255,255,.4);color:#fff" id="viaMail" data-i="via_mail">Send by email</a></div></div>
   </form>
@@ -344,6 +424,7 @@ function render(){
  document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
  $$('[data-i]').forEach(el=>{const v=t(el.dataset.i);if(el.hasAttribute('data-html'))el.innerHTML=v;else el.textContent=v});
  $('#langLbl').textContent=L.toUpperCase();
+ {const it=[t('sp_n'),t('ca_n'),t('po_n'),t('ar_n'),'GLOBALG.A.P.','13–15 °C',t('t3')];$('#mq').innerHTML=[...it,...it,...it,...it].map(x=>`<span>${esc(x)}</span>`).join('')}
  $('#langList').innerHTML=LANGS.map(l=>`<li><button type="button" data-l="${l}" aria-current="${l===L}"><span>${T[l].lname}</span><span>${l.toUpperCase()}</span></button></li>`).join('');
  $('#pgrid').innerHTML=PRODS.map((p,i)=>{const s=SRC(p.img);return (i===1?`<p class="also">${esc(t('also'))}</p>`:'')+`<article class="pc rv on${i===0?' ft':''}" style="--d:${i*.05}s"><div class="ph"><img src="${s.src}" srcset="${s.srcset}" sizes="${i===0?'(max-width:1000px) 92vw, 640px':'(max-width:600px) 92vw, (max-width:1000px) 46vw, 380px'}" alt="${esc(t(p.id+'_n'))}" loading="lazy" decoding="async"></div><div class="bd">${i===0?`<span class="tag">${esc(t('flag'))}</span>`:''}<h3>${esc(t(p.id+'_n'))}</h3><p class="ds">${esc(t(p.id+'_d'))}</p><dl><div><dt>${esc(t('l_var'))}</dt><dd>${esc(t(p.id+'_v'))}</dd></div><div><dt>${esc(t('l_pack'))}</dt><dd>${esc(t(p.id+'_p'))}</dd></div><div><dt>${esc(t('l_season'))}</dt><dd>${esc(t(p.id+'_s'))}</dd></div></dl><div class="q"><a href="#contact" data-p="${p.id}">${esc(t('ask'))} <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></a></div></div></article>`}).join('');
  $('#cal').innerHTML=`<thead><tr><th>${esc(t('var'))}</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>${esc(t('brix'))}</th></tr></thead><tbody>`+CAL.map(c=>`<tr><td>${c[0]}</td>${c[1].map(z=>`<td><bdi dir="ltr">${z}</bdi></td>`).join('')}<td><bdi dir="ltr">${c[2]}°</bdi></td></tr>`).join('')+'</tbody>';
