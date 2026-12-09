@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/f-crates-1280.webp" imagesrcset="img/f-crates-640.webp 640w, img/f-crates-1280.webp 1280w, img/f-crates-1900.webp 1900w" imagesizes="(max-width:900px) 92vw, 50vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/img/f-crates-1280.webp" imagesrcset="img/img/f-crates-640.webp 640w, img/img/f-crates-1280.webp 1280w, img/img/f-crates-1900.webp 1900w" imagesizes="(max-width:900px) 92vw, 50vw" fetchpriority="high">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Fruvia Land","url":"https://fruvialand1.com","telephone":"+201030973333","email":"export@fruvialand1.com","description":"GLOBALG.A.P. certified exporter of Egyptian sweet potatoes, carrots, potatoes and artichokes.","address":{"@type":"PostalAddress","addressCountry":"EG"}}</script>
 <style>
 :root{--bg:#f6f4ee;--card:#fff;--ink:#13241b;--mut:#5c6a62;--line:rgba(19,36,27,.1);--g:#1f4a35;--g2:#2c6a4b;--sage:#e5ebe2;--acc:#d9733b;--sf:'Fraunces',Georgia,serif;--f:'Inter','IBM Plex Sans Arabic','Noto Sans SC',system-ui,sans-serif;--e:cubic-bezier(.2,.8,.2,1)}
@@ -259,7 +259,8 @@ document.documentElement.classList.add('js');
 /* ===== EDIT HERE: company details ===== */
 const CONFIG={whatsapp:'201030973333',phones:['+20 103 097 3333','+20 122 682 9755'],emails:['export@fruvialand1.com','info@fruvialand1.com'],formEmail:'export@fruvialand1.com',web:'fruvialand1.com'};
 const U=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=75&auto=format&fit=crop`;
-const SRC=id=>/^f-/.test(id)?{src:`img/${id}-1280.webp`,srcset:`img/${id}-640.webp 640w, img/${id}-1280.webp 1280w, img/${id}-1900.webp 1900w`}:({src:U(id,900),srcset:[480,800,1200,1600].map(w=>`${U(id,w)} ${w}w`).join(', ')});
+const P='img/img/';/* folder where the photos are on GitHub */
+const SRC=id=>/^f-/.test(id)?{src:`${P}${id}-1280.webp`,srcset:`${P}${id}-640.webp 640w, ${P}${id}-1280.webp 1280w, ${P}${id}-1900.webp 1900w`}:({src:U(id,900),srcset:[480,800,1200,1600].map(w=>`${U(id,w)} ${w}w`).join(', ')});
 const HERO='f-crates';
 /* products: image = Unsplash photo id; months 1 = in season */
 const PRODS=[
