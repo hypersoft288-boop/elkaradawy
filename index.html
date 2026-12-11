@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+<link rel="preconnect" href="https://images.pexels.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1783553642630-792e38bf992a?w=1920&amp;q=80&amp;auto=format&amp;fit=crop" imagesrcset="https://images.unsplash.com/photo-1783553642630-792e38bf992a?w=828&amp;q=80&amp;auto=format&amp;fit=crop 828w, https://images.unsplash.com/photo-1783553642630-792e38bf992a?w=1280&amp;q=80&amp;auto=format&amp;fit=crop 1280w, https://images.unsplash.com/photo-1783553642630-792e38bf992a?w=1920&amp;q=80&amp;auto=format&amp;fit=crop 1920w, https://images.unsplash.com/photo-1783553642630-792e38bf992a?w=2560&amp;q=80&amp;auto=format&amp;fit=crop 2560w, https://images.unsplash.com/photo-1783553642630-792e38bf992a?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/7456548/pexels-photo-7456548.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" imagesrcset="https://images.pexels.com/photos/7456548/pexels-photo-7456548.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=828 828w, https://images.pexels.com/photos/7456548/pexels-photo-7456548.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280 1280w, https://images.pexels.com/photos/7456548/pexels-photo-7456548.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920 1920w, https://images.pexels.com/photos/7456548/pexels-photo-7456548.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2560 2560w, https://images.pexels.com/photos/7456548/pexels-photo-7456548.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=3840 3840w" imagesizes="100vw" fetchpriority="high">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fruvia Land — Premium Egyptian Sweet Potatoes</title>
@@ -475,20 +476,20 @@ h1 em,h2 em,.hero h1 em{color:#16a34a!important}
 document.documentElement.classList.add('js');
 /* ===== EDIT HERE: company details ===== */
 const CONFIG={whatsapp:'201030973333',phones:['+20 103 097 3333','+20 122 682 9755'],emails:['export@fruvialand1.com','info@fruvialand1.com'],formEmail:'export@fruvialand1.com',web:'fruvialand1.com'};
-const U=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
+const U=(id,w)=>id.startsWith('px:')?`https://images.pexels.com/photos/${id.slice(3)}?auto=compress&cs=tinysrgb&w=${w}`:`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
 const SRC=id=>/^f-/.test(id)?{src:`img/img/${id}-1280.webp`,srcset:`img/img/${id}-640.webp 640w, img/img/${id}-1280.webp 1280w, img/img/${id}-1900.webp 1900w`}:({src:U(id,1200),srcset:[600,900,1200,1600,2400].map(w=>`${U(id,w)} ${w}w`).join(', ')});
 const HERO='f-crates';
 /* products: image = Unsplash photo id; months 1 = in season */
 const PRODS=[
- {id:'sp',img:'1741112480266-62def497fa27',m:[1,1,1,1,0,0,0,1,1,1,1,1]},
+ {id:'sp',img:'px:36096910/pexels-photo-36096910/free-photo-of-fresh-sweet-potatoes-at-a-market-stall.jpeg',m:[1,1,1,1,0,0,0,1,1,1,1,1]},
  {id:'po',img:'1518977676601-b53f82aba655',m:[1,1,1,1,1,1,0,0,0,0,0,0]},
  {id:'ar',img:'1760108273010-7f2e53840a83',m:[1,1,1,1,0,0,0,0,0,0,0,1]},
  {id:'ca',img:'1598170845058-32b9d6a5da37',m:[1,1,1,1,1,0,0,0,0,0,0,1]},
  {id:'or',img:'1611080626919-7cf5a9dbab5b',m:[1,1,1,1,1,1,0,0,0,0,1,1]},
  {id:'pm',img:'1767895655075-32bcaa7d03ae',m:[0,0,0,0,0,0,0,1,1,1,1,1]},
  {id:'on',img:'1770430609141-48f0d1d5bf8d',m:[0,0,1,1,1,1,0,0,0,0,0,0]}];
-const SPS=['1783553642630-792e38bf992a','1741112480266-62def497fa27','1793621629526-475fa504f35c','1771340224790-9a8cc4a9a24a','1730815048561-45df6f7f331d','1744659749700-c4213f840355','1673533537845-7f7498faf85f','1570723735746-c9bd51bd7c40','1680472628312-9ff2605ee718'];
-const GAL=[['1793621629526-475fa504f35c','g1','tl'],['f-hall','g2','wd'],['1771340224790-9a8cc4a9a24a','g3',''],['f-team','g4','tl lo'],['f-bins','g5','lo'],['1673533537845-7f7498faf85f','g6','']];
+const SPS=['px:7456548/pexels-photo-7456548.jpeg','px:36096910/pexels-photo-36096910/free-photo-of-fresh-sweet-potatoes-at-a-market-stall.jpeg','px:32146989/pexels-photo-32146989/free-photo-of-close-up-of-fresh-organic-sweet-potatoes.jpeg','px:4617475/pexels-photo-4617475.jpeg','1744659749700-c4213f840355','px:2889093/pexels-photo-2889093.jpeg','1673533537845-7f7498faf85f','px:5199274/pexels-photo-5199274.jpeg'];
+const GAL=[['px:2889093/pexels-photo-2889093.jpeg','g1','tl'],['f-hall','g2','wd'],['px:4617475/pexels-photo-4617475.jpeg','g3',''],['f-team','g4','tl lo'],['f-bins','g5','lo'],['1673533537845-7f7498faf85f','g6','']];
 const CAL=[['Beauregard',['150–300','300–450','450–650','650+'],'12.5–14.5'],['Bellevue',['180–280','280–380','380–500','—'],'11.5–13.5'],['Evangeline',['150–300','300–450','450–600','—'],'13.0–15.0']];
 const T={
 en:{lname:'English',n_prod:'Products',n_vid:'Video',n_why:'Why Fruvia',n_proc:'Process',n_spec:'Specifications',n_ct:'Contact',cta:'Request a quote',
@@ -647,7 +648,7 @@ $('#vcc').addEventListener('click',e=>{ccOn=!ccOn;e.currentTarget.setAttribute('
 /* image path fallback: works whether photos are in img/ or img/img/ */
 document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;const u=im.getAttribute('src')||'';
 if(/img\/img\/f-/.test(u)&&!im.dataset.fb){im.dataset.fb=1;if(im.srcset)im.srcset=im.srcset.replace(/img\/img\/f-/g,'img/f-');im.src=u.replace('img/img/f-','img/f-');return}
-if(/images\.unsplash\.com/.test(u)){if(!im.dataset.r){im.dataset.r=1;im.removeAttribute('srcset');im.src=u.replace(/w=\d+/,'w=1200').replace('auto=format','fm=jpg');return}
+if(/images\.(unsplash|pexels)\.com/.test(u)){if(!im.dataset.r){im.dataset.r=1;im.removeAttribute('srcset');im.src=u.replace(/w=\d+/,'w=1200').replace('auto=format','fm=jpg').replace('auto=compress&','');return}
 im.style.visibility='hidden';const ph=im.closest('.ph,.sl,.g-it,figure');if(ph)ph.classList.add('noimg');if(im.closest('.hx-slides'))im.remove()}},true);
 /* boot */
 L=detect();render();onScroll();vUI();cap();
@@ -675,8 +676,8 @@ mx.addEventListener('mouseleave',()=>hl(null));
 </script>
 <script>
 (()=>{const box=document.getElementById('hxs'),dots=document.getElementById('hxd');if(!box)return;
-const HX=['1783553642630-792e38bf992a','1793621629526-475fa504f35c','1741112480266-62def497fa27','1771340224790-9a8cc4a9a24a','1730815048561-45df6f7f331d'];
-const UH=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
+const HX=['px:7456548/pexels-photo-7456548.jpeg','px:36096910/pexels-photo-36096910/free-photo-of-fresh-sweet-potatoes-at-a-market-stall.jpeg','px:2889093/pexels-photo-2889093.jpeg','px:32146989/pexels-photo-32146989/free-photo-of-close-up-of-fresh-organic-sweet-potatoes.jpeg'];
+const UH=(id,w)=>id.startsWith('px:')?`https://images.pexels.com/photos/${id.slice(3)}?auto=compress&cs=tinysrgb&w=${w}`:`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
 const set=(im,id)=>{if(/^f-/.test(id)){im.srcset=`img/img/${id}-640.webp 640w, img/img/${id}-1280.webp 1280w, img/img/${id}-1900.webp 1900w`;im.src=`img/img/${id}-1900.webp`}else{im.srcset=[828,1280,1920,2560,3840].map(w=>`${UH(id,w)} ${w}w`).join(', ');im.src=UH(id,1920)}};
 const ims=HX.map((id,k)=>{const im=document.createElement('img');im.alt='';im.decoding='async';im.sizes='100vw';im.dataset.id=id;if(k===0){im.fetchPriority='high';set(im,id);im.className='on'}box.appendChild(im);return im});
 dots.innerHTML=HX.map((_,k)=>`<b class="${k?'':'on'}"></b>`).join('');
@@ -685,7 +686,7 @@ const prep=k=>{const im=ims[k%ims.length];if(im&&!im.getAttribute('src'))set(im,
 const start=()=>{prep(1);prep(2)};if(ims[0].complete)start();else{ims[0].addEventListener('load',start,{once:true});ims[0].addEventListener('error',start,{once:true})}
 setInterval(()=>{if(document.hidden)return;const live=ims.filter(i=>i.isConnected);for(let s=1;s<=ims.length;s++){const k=(cur+s)%ims.length,im=ims[k];if(ok(im)){ims[cur].classList.remove('on');im.classList.add('on');cur=k;dots.querySelectorAll('b').forEach((d,i)=>d.classList.toggle('on',i===k));prep(k+1);prep(k+2);return}else prep(k)}},5500);
 const hp=document.getElementById('hxp');
-const draw=()=>{const F=window.__F;if(!F)return;const t=F.t,esc=F.esc;hp.innerHTML=F.P.map((p,k)=>{const th=/^f-/.test(p.img)?`img/img/${p.img}-640.webp`:`https://images.unsplash.com/photo-${p.img}?w=160&h=160&q=75&auto=format&fit=crop`;return `<a href="#products" class="${k?'':'top'}"><img src="${th}" alt="" loading="lazy" decoding="async"><span>${k?'':`<small>★ ${esc(t('hx_sp'))}</small>`}${esc(t(p.id+'_n'))}</span></a>`}).join('')};
+const draw=()=>{const F=window.__F;if(!F)return;const t=F.t,esc=F.esc;hp.innerHTML=F.P.map((p,k)=>{const th=/^f-/.test(p.img)?`img/img/${p.img}-640.webp`:p.img.startsWith('px:')?`https://images.pexels.com/photos/${p.img.slice(3)}?auto=compress&cs=tinysrgb&w=160&h=160&fit=crop`:`https://images.unsplash.com/photo-${p.img}?w=160&h=160&q=75&auto=format&fit=crop`;return `<a href="#products" class="${k?'':'top'}"><img src="${th}" alt="" loading="lazy" decoding="async"><span>${k?'':`<small>★ ${esc(t('hx_sp'))}</small>`}${esc(t(p.id+'_n'))}</span></a>`}).join('')};
 draw();new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});
 })();
 </script>
