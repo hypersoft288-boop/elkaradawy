@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="preload" as="image" href="img/img/f-crates-1900.webp" imagesrcset="img/img/f-crates-640.webp 640w, img/img/f-crates-1280.webp 1280w, img/img/f-crates-1900.webp 1900w" imagesizes="100vw" fetchpriority="high">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fruvia Land — Premium Egyptian Sweet Potatoes</title>
@@ -313,6 +315,68 @@ h1 em,h2 em,.hero h1 em{color:#16a34a!important}
 .certs span{display:inline-flex;align-items:center;gap:9px;padding:11px 18px 11px 12px!important;border-radius:16px!important;border:1px solid #dcfce7!important;background:linear-gradient(180deg,#fff,#f7fdf9)!important;box-shadow:0 10px 24px -16px rgba(20,83,45,.45);font-weight:600!important;color:#14532d;transition:transform .3s,box-shadow .3s}
 .certs span:hover{transform:translateY(-3px);box-shadow:0 16px 30px -16px rgba(20,83,45,.55)}
 .certs span:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:#16a34a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+
+/* ===== HERO X ===== */
+.hx{padding:88px clamp(10px,1.6vw,22px) 0}
+.hx-card{position:relative;max-width:1480px;margin:0 auto;min-height:min(88svh,900px);border-radius:clamp(24px,3vw,44px);overflow:hidden;background:radial-gradient(120% 90% at 20% 100%,#166534,#0b3d20 60%,#052e16);isolation:isolate;display:flex;align-items:flex-end;box-shadow:0 50px 100px -50px rgba(5,46,22,.55)}
+.hx-slides{position:absolute;inset:0;z-index:0}
+.hx-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.14);transition:opacity 1.6s cubic-bezier(.4,0,.2,1),transform 10s cubic-bezier(.15,.6,.2,1);color:transparent}
+.hx-slides img.on{opacity:1;transform:scale(1.02)}
+.hx-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(3,26,12,.82) 0%,rgba(3,26,12,.55) 40%,rgba(3,26,12,.08) 72%),linear-gradient(0deg,rgba(3,26,12,.7) 0%,transparent 42%)}
+[dir=rtl] .hx-shade{background:linear-gradient(270deg,rgba(3,26,12,.82) 0%,rgba(3,26,12,.55) 40%,rgba(3,26,12,.08) 72%),linear-gradient(0deg,rgba(3,26,12,.7) 0%,transparent 42%)}
+.hx-in{position:relative;z-index:2;padding:clamp(26px,5vw,76px);max-width:860px;color:#fff;animation:hxup 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hxup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hx-chip{display:inline-flex;gap:10px;align-items:center;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28);font-weight:600;font-size:14px;color:#fff}
+.hx-chip i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 5px rgba(74,222,128,.22);animation:hxp 2s infinite}
+@keyframes hxp{50%{box-shadow:0 0 0 9px rgba(74,222,128,0)}}
+.hx h1{font-size:clamp(46px,7.6vw,112px);line-height:.98;letter-spacing:-.04em;margin:22px 0 0;color:#fff!important;font-weight:700;text-wrap:balance}
+[dir=rtl] .hx h1,[lang=zh] .hx h1{letter-spacing:0;line-height:1.18}
+.hx h1 em{font-style:normal;background:linear-gradient(92deg,#dcfce7 0%,#4ade80 55%,#a3e635 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.hx-in p{font-size:clamp(16px,1.45vw,20px);line-height:1.65;color:rgba(255,255,255,.86);max-width:58ch;margin:22px 0 0}
+.hx .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hx .hx-out{display:inline-flex;align-items:center;gap:8px;color:#fff!important;border:1px solid rgba(255,255,255,.45)!important;background:rgba(255,255,255,.1)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.hx .hx-out:hover{background:rgba(255,255,255,.2)!important}
+[dir=rtl] .hx .hx-out .arr{transform:scaleX(-1)}
+.hx-glass{position:absolute;z-index:2;top:clamp(16px,2.6vw,34px);right:clamp(16px,2.6vw,34px);display:flex;flex-direction:column;gap:10px;padding:14px 16px;border-radius:20px;background:rgba(255,255,255,.14);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.28);color:#fff;animation:hxup 1s .3s cubic-bezier(.2,.8,.2,1) both}
+[dir=rtl] .hx-glass{right:auto;left:clamp(16px,2.6vw,34px)}
+.hx-glass .hg1{display:flex;align-items:center;gap:10px}
+.hx-glass .hg1 i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#22c55e;font-style:normal;font-weight:800;font-size:15px}
+.hx-glass b{display:block;font-size:14px;letter-spacing:.02em}.hx-glass small{display:block;font-size:12px;opacity:.85}
+.hx-glass .hg2{display:flex;align-items:center;gap:6px;padding-top:10px;border-top:1px solid rgba(255,255,255,.2)}
+.hx-glass .fl{width:24px;height:16px;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.4)}.hx-glass .fl svg{width:100%;height:100%;display:block}
+.hx-glass .hg2 small{margin-inline-start:4px}
+.hx-dots{position:absolute;z-index:2;bottom:clamp(18px,2.4vw,30px);left:50%;transform:translateX(-50%);display:flex;gap:6px;direction:ltr}
+.hx-dots b{width:22px;height:4px;border-radius:4px;background:rgba(255,255,255,.35);transition:width .5s,background .5s}
+.hx-dots b.on{width:46px;background:#fff}
+.hx-prods{max-width:1480px;margin:14px auto 0;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px;scrollbar-width:none}
+.hx-prods::-webkit-scrollbar{display:none}
+.hx-prods a{flex:1 0 auto;scroll-snap-align:start;display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:999px;background:#fff;border:1px solid #dcfce7;box-shadow:0 10px 24px -18px rgba(20,83,45,.5);color:#14532d;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .3s,box-shadow .3s}
+[dir=rtl] .hx-prods a{padding:8px 8px 8px 16px}
+.hx-prods a:hover{transform:translateY(-3px);box-shadow:0 16px 30px -16px rgba(20,83,45,.55)}
+.hx-prods a img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#dcfce7;color:transparent}
+.hx-prods a.top{background:linear-gradient(135deg,#14532d,#15803d);color:#fff;border-color:transparent}
+.hx-prods a.top small{display:block;font-size:11px;font-weight:700;color:#bbf7d0;letter-spacing:.04em}
+.hx-prods a span{line-height:1.15}
+.pc .ph,.sps .sl,.mx-m{background-color:#ecfdf3}
+.pc .ph{background-image:linear-gradient(110deg,#ecfdf3 30%,#f7fef9 50%,#ecfdf3 70%);background-size:220% 100%;animation:shim 1.6s linear infinite}
+@keyframes shim{to{background-position:-220% 0}}
+.noimg{background:linear-gradient(135deg,#bbf7d0,#4ade80)!important}
+@media(max-width:820px){
+ .hx{padding-top:78px}
+ .hx-card{min-height:calc(100svh - 150px);min-height:max(560px,calc(100svh - 150px))}
+ .hx-shade,[dir=rtl] .hx-shade{background:linear-gradient(0deg,rgba(3,26,12,.92) 0%,rgba(3,26,12,.6) 45%,rgba(3,26,12,.15) 75%,rgba(3,26,12,.35) 100%)}
+ .hx-in{padding:24px 22px 56px}
+ .hx h1{font-size:clamp(40px,11.5vw,64px)}
+ .hx-in p{font-size:15.5px;margin-top:14px}
+ .hx .acts{margin-top:22px}.hx .acts .btn{flex:1 1 auto;justify-content:center}
+ .hx-glass{top:14px;right:14px;padding:10px 12px;gap:8px;border-radius:16px}
+ [dir=rtl] .hx-glass{left:14px}
+ .hx-glass .hg1 i{width:24px;height:24px;font-size:12px}
+ .hx-glass .hg2 small{display:none}
+ .hx-dots{bottom:20px}
+ .hx-prods a{flex:0 0 auto;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.hx-slides img{transition:opacity .6s;transform:none!important}}
 </style>
 </head>
 <body>
@@ -325,20 +389,21 @@ h1 em,h2 em,.hero h1 em{color:#16a34a!important}
 </div></header>
 <div class="drawer" id="drawer"><a href="#products" data-i="n_prod">Products</a><a href="#video" data-i="n_vid">Video</a><a href="#farm" data-i="n_farm">Our farm</a><a href="#specs" data-i="n_spec">Specifications</a><a href="#contact" data-i="n_ct">Contact</a><a class="btn b-pri" href="#contact" data-i="cta">Request a quote</a></div>
 
-<section class="hero" id="top"><div class="wrap">
-  <div>
-    <span class="kick rv" data-i="h_k">Egyptian fresh produce exporter</span>
-    <h1 class="rv" style="--d:.05s" data-i="h_t" data-html>Premium Egyptian <em>sweet potatoes.</em></h1>
-    <p class="lead rv" style="--d:.1s" data-i="h_p">Sweet potatoes, carrots, potatoes and artichokes — graded, packed to your specification and shipped in an unbroken cold chain.</p>
-    <div class="acts rv" style="--d:.15s"><a class="btn b-pri" href="#contact" data-i="cta">Request a quote</a><a class="btn b-out" href="#products"><span data-i="h_b2">View products</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></a></div>
-    <div class="trust rv" style="--d:.2s">
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>GLOBALG.A.P.</span>
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><bdi dir="ltr">13–15 °C</bdi>&nbsp;<span data-i="t2">cold chain</span></span>
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i="t3">Weekly dispatch</span></span>
-    </div>
+<section class="hx" id="top">
+ <div class="hx-card">
+  <div class="hx-slides" id="hxs" aria-hidden="true"></div>
+  <div class="hx-shade"></div>
+  <div class="hx-glass"><div class="hg1"><i>✓</i><span><b><bdi dir="ltr">GLOBALG.A.P.</bdi></b><small data-i="cert">Certified for export</small></span></div><div class="hg2"><span class="fl"><svg viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></svg></span><span class="fl"><svg viewBox="0 0 12 6"><rect x="3" width="9" height="2" fill="#00732F"/><rect x="3" y="2" width="9" height="2" fill="#fff"/><rect x="3" y="4" width="9" height="2" fill="#000"/><rect width="3" height="6" fill="#FF0000"/></svg></span><span class="fl"><svg viewBox="0 0 12 6"><rect width="12" height="2" fill="#007A3D"/><rect y="2" width="12" height="2" fill="#fff"/><rect y="4" width="12" height="2" fill="#CE1126"/><path d="M0 0L3 2V4L0 6Z" fill="#000"/></svg></span><small data-i="hx_ex">Exporting to Europe &amp; the Gulf</small></div></div>
+  <div class="hx-in">
+   <span class="hx-chip"><i></i><span data-i="h_k">Fruvia Land · Product of Egypt</span></span>
+   <h1 data-i="h_t" data-html>From our farms<br><em>to the whole world.</em></h1>
+   <p data-i="h_p">Sweet potatoes are our specialty.</p>
+   <div class="acts"><a class="btn b-pri" href="#contact" data-i="cta">Request a quote</a><a class="btn hx-out" href="#products"><span data-i="h_b2">View products</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></a></div>
   </div>
-  <div class="hpicw rv" style="--d:.1s"><div class="spin" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-size="10.5" font-weight="700" letter-spacing="3.2" fill="#fff"><textPath href="#cp">PRODUCT OF EGYPT · GLOBALG.A.P. · </textPath></text></svg><b>100%<br>Fresh</b></div><div class="hpic"><img id="heroImg" alt="Fresh sweet potatoes" fetchpriority="high"><div class="hbadge"><i>GAP</i><span><b>GLOBALG.A.P.</b><span data-i="cert">Certified for export</span></span></div></div></div>
-</div></section>
+  <div class="hx-dots" id="hxd"></div>
+ </div>
+ <div class="hx-prods" id="hxp"></div>
+</section>
 
 <section class="sec" id="products" style="padding-top:clamp(40px,5vw,70px)"><div class="wrap">
   <div class="head"><div><span class="kick rv" data-i="p_k">Our products</span><h2 class="rv" data-i="p_t" data-html>Four crops, <em>one standard.</em></h2></div><p class="lead rv" data-i="p_p" style="margin:0">Every lot is graded, packed and documented to the specification of your market.</p></div>
@@ -411,19 +476,18 @@ h1 em,h2 em,.hero h1 em{color:#16a34a!important}
 document.documentElement.classList.add('js');
 /* ===== EDIT HERE: company details ===== */
 const CONFIG={whatsapp:'201030973333',phones:['+20 103 097 3333','+20 122 682 9755'],emails:['export@fruvialand1.com','info@fruvialand1.com'],formEmail:'export@fruvialand1.com',web:'fruvialand1.com'};
-const U=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=75&auto=format&fit=crop`;
-const SRC=id=>/^f-/.test(id)?{src:`img/${id}-1280.webp`,srcset:`img/${id}-640.webp 640w, img/${id}-1280.webp 1280w, img/${id}-1900.webp 1900w`}:({src:U(id,900),srcset:[480,800,1200,1600].map(w=>`${U(id,w)} ${w}w`).join(', ')});
+const U=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
+const SRC=id=>/^f-/.test(id)?{src:`img/img/${id}-1280.webp`,srcset:`img/img/${id}-640.webp 640w, img/img/${id}-1280.webp 1280w, img/img/${id}-1900.webp 1900w`}:({src:U(id,1200),srcset:[600,900,1200,1600,2400].map(w=>`${U(id,w)} ${w}w`).join(', ')});
 const HERO='f-crates';
 /* products: image = Unsplash photo id; months 1 = in season */
 const PRODS=[
  {id:'sp',img:'f-harvest',m:[1,1,1,1,0,0,0,1,1,1,1,1]},
- {id:'or',img:'1611080626919-7cf5a9dbab5b',m:[1,1,1,1,1,1,0,0,0,0,1,1]},
  {id:'po',img:'1518977676601-b53f82aba655',m:[1,1,1,1,1,1,0,0,0,0,0,0]},
- {id:'on',img:'1770430609141-48f0d1d5bf8d',m:[0,0,1,1,1,1,0,0,0,0,0,0]},
- {id:'gr',img:'1599678695930-bfd6ad507037',m:[0,0,0,0,1,1,1,0,0,0,0,0]},
- {id:'pm',img:'1767895655075-32bcaa7d03ae',m:[0,0,0,0,0,0,0,1,1,1,1,1]},
+ {id:'ar',img:'1760108273010-7f2e53840a83',m:[1,1,1,1,0,0,0,0,0,0,0,1]},
  {id:'ca',img:'1598170845058-32b9d6a5da37',m:[1,1,1,1,1,0,0,0,0,0,0,1]},
- {id:'ar',img:'1760108273010-7f2e53840a83',m:[1,1,1,1,0,0,0,0,0,0,0,1]}];
+ {id:'or',img:'1611080626919-7cf5a9dbab5b',m:[1,1,1,1,1,1,0,0,0,0,1,1]},
+ {id:'pm',img:'1767895655075-32bcaa7d03ae',m:[0,0,0,0,0,0,0,1,1,1,1,1]},
+ {id:'on',img:'1770430609141-48f0d1d5bf8d',m:[0,0,1,1,1,1,0,0,0,0,0,0]}];
 const SPS=['f-sun','f-sp1','1771340224790-9a8cc4a9a24a','f-blue','1730815048561-45df6f7f331d','f-sp2','1680472628312-9ff2605ee718','f-sp3','f-white','1744659749700-c4213f840355'];
 const GAL=[['f-sun','g1','tl'],['f-hall','g2','wd'],['f-blue','g3',''],['f-team','g4','tl lo'],['f-bins','g5','lo'],['f-white','g6','']];
 const CAL=[['Beauregard',['150–300','300–450','450–650','650+'],'12.5–14.5'],['Bellevue',['180–280','280–380','380–500','—'],'11.5–13.5'],['Evangeline',['150–300','300–450','450–600','—'],'13.0–15.0']];
@@ -489,14 +553,15 @@ zh:{lname:'中文',n_prod:'产品',n_vid:'视频',n_why:'为何选择我们',n_p
  c_k:'联系我们',c_t:'获取<em>报价。</em>',c_p:'告诉我们产品、数量和目的地，出口团队将在一个工作日内回复。',c_wa:'WhatsApp / 电话',c_mail:'电子邮箱',c_web:'网站',
  f_name:'姓名',f_company:'公司',f_country:'国家',f_email:'电子邮箱',f_prod:'产品',f_phone:'电话 / WhatsApp',f_qty:'数量（柜）',f_port:'目的港',f_msg:'备注',any:'不限',submit:'发送询价',sending:'发送中…',req:'请填写必填项。',sent_t:'询价已发送',sent_p:'感谢您！出口团队将尽快联系您。',fail_t:'还差一步',fail_p:'无法自动发送，请通过 WhatsApp 或邮件发送：',via_wa:'WhatsApp 发送',via_mail:'邮件发送',foot:'© 2026 Fruvia Land · 埃及原产 · GLOBALG.A.P.'}};
 const NEW={"en": {"h_k": "Egyptian sweet potato specialists", "h_t": "Premium Egyptian <em>sweet potatoes.</em>", "h_p": "Beauregard, Bellevue and Evangeline — cured, graded and packed to your specification, and shipped weekly in an unbroken cold chain. We also export carrots, potatoes and artichokes.", "p_t": "Sweet potatoes <em>first.</em>", "p_p": "Our specialty, grown and cured with care — plus a short range of fresh vegetables from the same packhouse.", "flag": "Our specialty", "also": "Also from Fruvia Land", "sp_d": "Our core crop. Copper skin and deep-orange flesh, cured at 29 °C for natural sweetness, firm texture and long shelf life — graded S to XL for UK, EU and GCC retail."}, "ar": {"h_k": "متخصصون في البطاطا المصرية", "h_t": "بطاطا مصرية <em>فاخرة.</em>", "h_p": "بوريجارد وبلفيو وإيفانجلين، معالَجة ومفرزة ومعبّأة حسب مواصفاتك، وتُشحن أسبوعياً في سلسلة تبريد لا تنقطع. ونصدّر كمان الجزر والبطاطس والخرشوف.", "p_t": "البطاطا <em>أولاً.</em>", "p_p": "تخصصنا الأساسي، نزرعه ونعالجه بعناية، ومعه مجموعة مختارة من الخضروات الطازجة من نفس المحطة.", "flag": "تخصصنا", "also": "ومن فروفيا لاند كمان", "sp_d": "محصولنا الأساسي. قشرة نحاسية ولب برتقالي غامق، معالَجة عند 29°م لحلاوة طبيعية وقوام متماسك وعمر تخزين أطول، ومدرّجة من S إلى XL لأسواق بريطانيا وأوروبا والخليج."}, "nl": {"h_k": "Specialist in Egyptische zoete aardappelen", "h_t": "Premium Egyptische <em>zoete aardappelen.</em>", "h_p": "Beauregard, Bellevue en Evangeline — gecureerd, gesorteerd en verpakt volgens uw specificatie en wekelijks verscheept in een gesloten koelketen. We exporteren ook wortelen, aardappelen en artisjokken.", "p_t": "Zoete aardappelen <em>eerst.</em>", "p_p": "Onze specialiteit, met zorg geteeld en gecureerd — aangevuld met een kort assortiment verse groenten uit hetzelfde pakhuis.", "flag": "Onze specialiteit", "also": "Ook van Fruvia Land", "sp_d": "Ons kerngewas. Koperen schil en dieporanje vruchtvlees, gecureerd bij 29 °C voor natuurlijke zoetheid, stevige structuur en lange houdbaarheid — gesorteerd van S tot XL voor retail in het VK, de EU en de GCC."}, "zh": {"h_k": "埃及红薯专家", "h_t": "优质埃及<em>红薯。</em>", "h_p": "Beauregard、Bellevue、Evangeline——按您的规格愈伤、分级、包装，每周全程冷链发运。我们也出口胡萝卜、土豆和洋蓟。", "p_t": "红薯<em>为先。</em>", "p_p": "我们的核心产品，精心种植与愈伤——另有同一包装厂出品的精选新鲜蔬菜。", "flag": "核心产品", "also": "Fruvia Land 其他产品", "sp_d": "我们的核心作物。铜色外皮、深橙果肉，经29°C愈伤处理，天然香甜、质地紧实、耐储存——按S至XL分级，供应英国、欧盟及海湾零售市场。"}};for(const l in NEW)Object.assign(T[l],NEW[l]);const G2={"en": {"n_farm": "Our farm", "g_k": "Our farm & packhouse", "g_t": "Real photos, <em>real harvest.</em>", "g_p": "No stock images — this is our produce, our crates and our team.", "g1": "Harvest day", "g2": "Palletised and ready to ship", "g3": "Lifted by hand", "g4": "Our quality team", "g5": "Graded by calibre", "g6": "Straight from the field", "mk_l": "We ship to", "mk_v": "UK & EU · Scandinavia · GCC"}, "ar": {"n_farm": "مزرعتنا", "g_k": "مزرعتنا ومحطتنا", "g_t": "صور حقيقية، <em>وحصاد حقيقي.</em>", "g_p": "مش صور جاهزة، دي محاصيلنا وصناديقنا وفريقنا.", "g1": "يوم الحصاد", "g2": "على البالتات وجاهزة للشحن", "g3": "تقليع يدوي", "g4": "فريق الجودة", "g5": "فرز حسب الحجم", "g6": "من الأرض مباشرة", "mk_l": "نشحن إلى", "mk_v": "بريطانيا وأوروبا · الدول الإسكندنافية · الخليج"}, "nl": {"n_farm": "Onze teelt", "g_k": "Ons veld & pakhuis", "g_t": "Echte foto’s, <em>echte oogst.</em>", "g_p": "Geen stockfoto’s — dit is ons product, onze kratten en ons team.", "g1": "Oogstdag", "g2": "Op pallets, klaar voor verzending", "g3": "Met de hand gerooid", "g4": "Ons kwaliteitsteam", "g5": "Gesorteerd op kaliber", "g6": "Rechtstreeks van het veld", "mk_l": "Wij leveren aan", "mk_v": "VK & EU · Scandinavië · GCC"}, "zh": {"n_farm": "我们的农场", "g_k": "农场与包装厂", "g_t": "真实照片，<em>真实收成。</em>", "g_p": "没有图库照片——这就是我们的产品、周转筐和团队。", "g1": "采收日", "g2": "打托完毕，准备发运", "g3": "人工采挖", "g4": "品质团队", "g5": "按规格分级", "g6": "田间直采", "mk_l": "出口至", "mk_v": "英国及欧盟 · 北欧 · 海湾国家"}};for(const l in G2)Object.assign(T[l],G2[l]);const M3={"en": {"mk_k": "Track record", "mk_l": "From Egypt to <em>Europe & the Gulf.</em>", "mk_p": "Our sweet potatoes already reach importers in three countries — same grading, same cold chain, same quality on every container.", "mk_s1": "Export markets", "mk_s2": "Regions", "c_nl": "Netherlands", "c_ae": "UAE", "c_kw": "Kuwait", "c_eu": "Europe", "c_gcc": "Gulf", "c_eg": "Egypt · Origin"}, "ar": {"mk_k": "خبرتنا في التصدير", "mk_l": "من مصر إلى <em>أوروبا والخليج.</em>", "mk_p": "بطاطتنا وصلت بالفعل لمستوردين في ثلاث دول — بنفس الفرز ونفس سلسلة التبريد ونفس الجودة في كل كونتينر.", "mk_s1": "أسواق تصدير", "mk_s2": "مناطق", "c_nl": "هولندا", "c_ae": "الإمارات", "c_kw": "الكويت", "c_eu": "أوروبا", "c_gcc": "الخليج", "c_eg": "مصر · المنشأ"}, "nl": {"mk_k": "Track record", "mk_l": "Van Egypte naar <em>Europa & de Golf.</em>", "mk_p": "Onze zoete aardappelen bereiken al importeurs in drie landen — dezelfde sortering, dezelfde koelketen, dezelfde kwaliteit in elke container.", "mk_s1": "Exportmarkten", "mk_s2": "Regio’s", "c_nl": "Nederland", "c_ae": "VAE", "c_kw": "Koeweit", "c_eu": "Europa", "c_gcc": "Golfregio", "c_eg": "Egypte · Herkomst"}, "zh": {"mk_k": "出口业绩", "mk_l": "从埃及到<em>欧洲与海湾。</em>", "mk_p": "我们的红薯已出口至三个国家的进口商——每个货柜都保持统一分级、全程冷链和稳定品质。", "mk_s1": "出口市场", "mk_s2": "区域", "c_nl": "荷兰", "c_ae": "阿联酋", "c_kw": "科威特", "c_eu": "欧洲", "c_gcc": "海湾地区", "c_eg": "埃及 · 产地"}};for(const l in M3)Object.assign(T[l],M3[l]);const P2={"en": {"or_n": "Oranges", "or_d": "Juicy Valencia and Navel oranges — Egypt is the world’s largest orange exporter.", "or_v": "Valencia · Navel", "or_p": "15 kg cartons, to your spec", "or_s": "Nov – Jun", "or_b": "Egypt · #1 orange exporter", "on_n": "Onions", "on_d": "Firm golden and red onions with dry, clean skins for long transport.", "on_v": "Golden · Red", "on_p": "Mesh bags, to your spec", "on_s": "Mar – Jun", "gr_n": "Table Grapes", "gr_d": "Crisp, sweet early-season grapes for European shoulder months.", "gr_v": "Seedless · Red & white", "gr_p": "Punnets or cartons", "gr_s": "May – Jul", "pm_n": "Pomegranates", "pm_d": "Wonderful pomegranates with deep-red arils and balanced sweetness.", "pm_v": "Wonderful", "pm_p": "Cartons, to your spec", "pm_s": "Aug – Dec", "also": "More from our export range", "h_p": "Sweet potatoes are our specialty — Beauregard, Bellevue and Evangeline, cured and packed to your spec. We also export Egypt’s top crops: oranges, potatoes, onions, grapes and more."}, "ar": {"or_n": "برتقال", "or_d": "برتقال فالنسيا وأبو سرة مليان عصير، ومصر أكبر مصدّر للبرتقال في العالم.", "or_v": "فالنسيا · أبو سرة", "or_p": "كراتين 15 كجم حسب طلبك", "or_s": "نوفمبر – يونيو", "or_b": "مصر · الأولى عالمياً في البرتقال", "on_n": "بصل", "on_d": "بصل ذهبي وأحمر متماسك بقشرة جافة ونضيفة يتحمل الشحن الطويل.", "on_v": "ذهبي · أحمر", "on_p": "شكائر شبك حسب طلبك", "on_s": "مارس – يونيو", "gr_n": "عنب", "gr_d": "عنب مقرمش وحلو في بداية الموسم الأوروبي.", "gr_v": "بدون بذور · أحمر وأبيض", "gr_p": "علب أو كراتين", "gr_s": "مايو – يوليو", "pm_n": "رمان", "pm_d": "رمان وندرفل بحبات حمراء غامقة وطعم متوازن.", "pm_v": "وندرفل", "pm_p": "كراتين حسب طلبك", "pm_s": "أغسطس – ديسمبر", "also": "كمان من قائمة صادراتنا", "h_p": "البطاطا تخصصنا الأساسي: بوريجارد وبلفيو وإيفانجلين، معالَجة ومعبأة حسب مواصفاتك. ونصدّر كمان أهم المحاصيل المصرية: البرتقال والبطاطس والبصل والعنب وغيرها."}, "nl": {"or_n": "Sinaasappels", "or_d": "Sappige Valencia- en Navel-sinaasappels — Egypte is ’s werelds grootste sinaasappelexporteur.", "or_v": "Valencia · Navel", "or_p": "Dozen 15 kg, naar wens", "or_s": "nov – jun", "or_b": "Egypte · #1 sinaasappelexporteur", "on_n": "Uien", "on_d": "Stevige gele en rode uien met droge, schone schil voor lang transport.", "on_v": "Geel · Rood", "on_p": "Netzakken, naar wens", "on_s": "mrt – jun", "gr_n": "Tafeldruiven", "gr_d": "Knapperige, zoete vroege druiven voor de Europese tussenmaanden.", "gr_v": "Pitloos · Rood & wit", "gr_p": "Bakjes of dozen", "gr_s": "mei – jul", "pm_n": "Granaatappels", "pm_d": "Wonderful-granaatappels met dieprode pitjes en evenwichtige zoetheid.", "pm_v": "Wonderful", "pm_p": "Dozen, naar wens", "pm_s": "aug – dec", "also": "Meer uit ons exportassortiment", "h_p": "Zoete aardappelen zijn onze specialiteit — Beauregard, Bellevue en Evangeline, gecureerd en verpakt naar wens. We exporteren ook Egyptes topgewassen: sinaasappels, aardappelen, uien, druiven en meer."}, "zh": {"or_n": "橙子", "or_d": "多汁的瓦伦西亚橙和脐橙——埃及是全球最大的橙子出口国。", "or_v": "瓦伦西亚 · 脐橙", "or_p": "15 公斤纸箱，按需定制", "or_s": "11月 – 6月", "or_b": "埃及 · 全球第一橙子出口国", "on_n": "洋葱", "on_d": "结实的黄洋葱和红洋葱，外皮干燥干净，耐长途运输。", "on_v": "黄 · 红", "on_p": "网袋，按需定制", "on_s": "3月 – 6月", "gr_n": "鲜食葡萄", "gr_d": "脆甜的早季葡萄，填补欧洲淡季。", "gr_v": "无籽 · 红提与白提", "gr_p": "小盒或纸箱", "gr_s": "5月 – 7月", "pm_n": "石榴", "pm_d": "“美好”品种石榴，籽粒深红，甜度均衡。", "pm_v": "Wonderful", "pm_p": "纸箱，按需定制", "pm_s": "8月 – 12月", "also": "更多出口产品", "h_p": "红薯是我们的专长——Beauregard、Bellevue、Evangeline，按您的规格愈伤与包装。我们也出口埃及的主力作物：橙子、土豆、洋葱、葡萄等。"}};for(const l in P2)Object.assign(T[l],P2[l]);
+const H3={"ar": {"h_k": "فروفيا لاند · منتج مصري", "h_t": "من خير مزارعنا<br><em>لكل العالم.</em>", "h_p": "البطاطا تخصصنا الأول — ومعها البطاطس والخرشوف والجزر والبرتقال والرمان والبصل. مفروزة ومعبّأة حسب طلبك، ومشحونة في سلسلة تبريد متواصلة.", "hx_ex": "نصدّر لأوروبا والخليج", "hx_sp": "تخصصنا", "h_b2": "منتجاتنا"}, "en": {"h_k": "Fruvia Land · Product of Egypt", "h_t": "From our farms<br><em>to the whole world.</em>", "h_p": "Sweet potatoes are our specialty — alongside potatoes, artichokes, carrots, oranges, pomegranates and onions. Graded, packed to your spec and shipped in an unbroken cold chain.", "hx_ex": "Exporting to Europe & the Gulf", "hx_sp": "Our specialty", "h_b2": "Our products"}, "nl": {"h_k": "Fruvia Land · Product van Egypte", "h_t": "Van onze velden<br><em>naar de hele wereld.</em>", "h_p": "Zoete aardappelen zijn onze specialiteit — samen met aardappelen, artisjokken, wortelen, sinaasappelen, granaatappels en uien. Gesorteerd, verpakt naar uw wens en verzonden in een ononderbroken koelketen.", "hx_ex": "Export naar Europa & de Golf", "hx_sp": "Onze specialiteit", "h_b2": "Onze producten"}, "zh": {"h_k": "Fruvia Land · 埃及产品", "h_t": "从我们的农场<br><em>走向全世界。</em>", "h_p": "红薯是我们的核心产品——同时供应土豆、洋蓟、胡萝卜、橙子、石榴和洋葱。按您的规格分级包装，全程冷链运输。", "hx_ex": "出口至欧洲及海湾地区", "hx_sp": "核心产品", "h_b2": "我们的产品"}};for(const l in H3)Object.assign(T[l],H3[l]);
 const LANGS=['ar','en','nl','zh'];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L='en';const t=k=>(T[L]&&T[L][k]!=null?T[L][k]:T.en[k]??k);
+window.__F={P:PRODS,t:k=>t(k),esc:x=>esc(x)};
 const store={get(){try{return localStorage.getItem('fl_lang')}catch(e){return null}},set(v){try{localStorage.setItem('fl_lang',v)}catch(e){}}};
 function detect(){const s=store.get();if(LANGS.includes(s))return s;for(const l of (navigator.languages||[navigator.language||'en'])){const p=String(l).toLowerCase().slice(0,2);if(LANGS.includes(p))return p}return 'en'}
 const ico=(d,w=20)=>`<svg width="${w}" height="${w}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
-const hi=$('#heroImg'),hs=SRC(HERO);hi.srcset=hs.srcset;hi.sizes='(max-width:900px) 92vw, 50vw';hi.src=hs.src;
 function chips(id,name,arr){const el=$(id),cur=(el.querySelector('input:checked')||{}).value||'';el.innerHTML=[['',t('any')],...arr].map((a,i)=>`<input type="radio" name="${name}" id="${name}${i}" value="${esc(a[0])}"${(cur===a[0]||(!cur&&i===0))?' checked':''}><label for="${name}${i}">${esc(a[1])}</label>`).join('')}
 function render(){
  document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
@@ -581,7 +646,10 @@ function cap(){const el=$('#cap');if(L==='ar'||!ccOn){el.classList.remove('show'
 V.addEventListener('timeupdate',cap);V.addEventListener('seeked',cap);
 $('#vcc').addEventListener('click',e=>{ccOn=!ccOn;e.currentTarget.setAttribute('aria-pressed',ccOn);lastCue=-1;cap()});
 /* image path fallback: works whether photos are in img/ or img/img/ */
-document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||im.dataset.fb)return;const u=im.getAttribute('src')||'';if(/^img\/f-/.test(u)){im.dataset.fb=1;if(im.srcset)im.srcset=im.srcset.replace(/img\/f-/g,'img/img/f-');im.src=u.replace('img/f-','img/img/f-')}},true);
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;const u=im.getAttribute('src')||'';
+if(/img\/img\/f-/.test(u)&&!im.dataset.fb){im.dataset.fb=1;if(im.srcset)im.srcset=im.srcset.replace(/img\/img\/f-/g,'img/f-');im.src=u.replace('img/img/f-','img/f-');return}
+if(/images\.unsplash\.com/.test(u)){if(!im.dataset.r){im.dataset.r=1;im.removeAttribute('srcset');im.src=u.replace(/w=\d+/,'w=1200').replace('auto=format','fm=jpg');return}
+im.style.visibility='hidden';const ph=im.closest('.ph,.sl,.g-it,figure');if(ph)ph.classList.add('noimg');if(im.closest('.hx-slides'))im.remove()}},true);
 /* boot */
 L=detect();render();onScroll();vUI();cap();
 const showAll=()=>$$('.rv:not(.on)').forEach(el=>el.classList.add('on'));
@@ -604,6 +672,22 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){mx.cla
 const hl=r=>{mx.classList.toggle('dim',!!r);mx.querySelectorAll('[data-r]').forEach(el=>el.classList.toggle('hl',!!r&&el.dataset.r===r))};
 mx.addEventListener('mouseover',e=>{const el=e.target.closest('[data-r]');hl(el&&el.dataset.r!=='eg'?el.dataset.r:null)});
 mx.addEventListener('mouseleave',()=>hl(null));
+})();
+</script>
+<script>
+(()=>{const box=document.getElementById('hxs'),dots=document.getElementById('hxd');if(!box)return;
+const HX=['f-crates','1771340224790-9a8cc4a9a24a','f-harvest','1730815048561-45df6f7f331d','f-sun','1680472628312-9ff2605ee718'];
+const UH=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
+const set=(im,id)=>{if(/^f-/.test(id)){im.srcset=`img/img/${id}-640.webp 640w, img/img/${id}-1280.webp 1280w, img/img/${id}-1900.webp 1900w`;im.src=`img/img/${id}-1900.webp`}else{im.srcset=[828,1280,1920,2560,3840].map(w=>`${UH(id,w)} ${w}w`).join(', ');im.src=UH(id,1920)}};
+const ims=HX.map((id,k)=>{const im=document.createElement('img');im.alt='';im.decoding='async';im.sizes='100vw';im.dataset.id=id;if(k===0){im.fetchPriority='high';set(im,id);im.className='on'}box.appendChild(im);return im});
+dots.innerHTML=HX.map((_,k)=>`<b class="${k?'':'on'}"></b>`).join('');
+let cur=0;const ok=im=>im.isConnected&&im.complete&&im.naturalWidth>0;
+const prep=k=>{const im=ims[k%ims.length];if(im&&!im.getAttribute('src'))set(im,im.dataset.id)};
+const start=()=>{prep(1);prep(2)};if(ims[0].complete)start();else{ims[0].addEventListener('load',start,{once:true});ims[0].addEventListener('error',start,{once:true})}
+setInterval(()=>{if(document.hidden)return;const live=ims.filter(i=>i.isConnected);for(let s=1;s<=ims.length;s++){const k=(cur+s)%ims.length,im=ims[k];if(ok(im)){ims[cur].classList.remove('on');im.classList.add('on');cur=k;dots.querySelectorAll('b').forEach((d,i)=>d.classList.toggle('on',i===k));prep(k+1);prep(k+2);return}else prep(k)}},5500);
+const hp=document.getElementById('hxp');
+const draw=()=>{const F=window.__F;if(!F)return;const t=F.t,esc=F.esc;hp.innerHTML=F.P.map((p,k)=>{const th=/^f-/.test(p.img)?`img/img/${p.img}-640.webp`:`https://images.unsplash.com/photo-${p.img}?w=160&h=160&q=75&auto=format&fit=crop`;return `<a href="#products" class="${k?'':'top'}"><img src="${th}" alt="" loading="lazy" decoding="async"><span>${k?'':`<small>★ ${esc(t('hx_sp'))}</small>`}${esc(t(p.id+'_n'))}</span></a>`}).join('')};
+draw();new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});
 })();
 </script>
 </body>
