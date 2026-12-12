@@ -3,7 +3,7 @@
 <head>
 <link rel="preconnect" href="https://images.pexels.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-<link rel="preload" as="image" href="img/img/f-rows-1280.webp" imagesrcset="img/img/f-rows-640.webp 640w, img/img/f-rows-1280.webp 1280w, img/img/f-rows-1900.webp 1900w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="f-rows-1280.webp" imagesrcset="f-rows-640.webp 640w, f-rows-1280.webp 1280w, f-rows-1900.webp 1900w" imagesizes="100vw" fetchpriority="high">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fruvia Land — Premium Egyptian Sweet Potatoes</title>
@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<script>window.FD=id=>/^f-(rows|box|wh|hand|crates2|field)$/.test(id)?'':'img/img/';</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Fruvia Land","url":"https://fruvialand1.com","telephone":"+201030973333","email":"export@fruvialand1.com","description":"GLOBALG.A.P. certified exporter of Egyptian sweet potatoes, carrots, potatoes and artichokes.","address":{"@type":"PostalAddress","addressCountry":"EG"}}</script>
 <style>
 :root{--bg:#f6f4ee;--card:#fff;--ink:#13241b;--mut:#5c6a62;--line:rgba(19,36,27,.1);--g:#1f4a35;--g2:#2c6a4b;--sage:#e5ebe2;--acc:#d9733b;--sf:'Fraunces',Georgia,serif;--f:'Inter','IBM Plex Sans Arabic','Noto Sans SC',system-ui,sans-serif;--e:cubic-bezier(.2,.8,.2,1)}
@@ -478,7 +479,7 @@ document.documentElement.classList.add('js');
 /* ===== EDIT HERE: company details ===== */
 const CONFIG={whatsapp:'201030973333',phones:['+20 103 097 3333','+20 122 682 9755'],emails:['export@fruvialand1.com','info@fruvialand1.com'],formEmail:'export@fruvialand1.com',web:'fruvialand1.com'};
 const U=(id,w)=>id.startsWith('px:')?`https://images.pexels.com/photos/${id.slice(3)}?auto=compress&cs=tinysrgb&w=${w}`:`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
-const SRC=id=>/^f-/.test(id)?{src:`img/img/${id}-1280.webp`,srcset:`img/img/${id}-640.webp 640w, img/img/${id}-1280.webp 1280w, img/img/${id}-1900.webp 1900w`}:({src:U(id,1200),srcset:[600,900,1200,1600,2400].map(w=>`${U(id,w)} ${w}w`).join(', ')});
+const SRC=id=>/^f-/.test(id)?{src:`${FD(id)}${id}-1280.webp`,srcset:`${FD(id)}${id}-640.webp 640w, ${FD(id)}${id}-1280.webp 1280w, ${FD(id)}${id}-1900.webp 1900w`}:({src:U(id,1200),srcset:[600,900,1200,1600,2400].map(w=>`${U(id,w)} ${w}w`).join(', ')});
 const HERO='f-crates';
 /* products: image = Unsplash photo id; months 1 = in season */
 const PRODS=[
@@ -648,6 +649,7 @@ V.addEventListener('timeupdate',cap);V.addEventListener('seeked',cap);
 $('#vcc').addEventListener('click',e=>{ccOn=!ccOn;e.currentTarget.setAttribute('aria-pressed',ccOn);lastCue=-1;cap()});
 /* image path fallback: works whether photos are in img/ or img/img/ */
 document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;const u=im.getAttribute('src')||'';
+if(/^f-[a-z0-9]+-\d+\.webp$/.test(u)&&!im.dataset.fr){im.dataset.fr=1;if(im.srcset)im.srcset=im.srcset.replace(/(^|\s)(f-)/g,'$1img/img/$2');im.src='img/img/'+u;return}
 if(/img\/img\/f-/.test(u)&&!im.dataset.fb){im.dataset.fb=1;if(im.srcset)im.srcset=im.srcset.replace(/img\/img\/f-/g,'img/f-');im.src=u.replace('img/img/f-','img/f-');return}
 if(/images\.(unsplash|pexels)\.com/.test(u)){if(!im.dataset.r){im.dataset.r=1;im.removeAttribute('srcset');im.src=u.replace(/w=\d+/,'w=1200').replace('auto=format','fm=jpg').replace('auto=compress&','');return}
 im.style.visibility='hidden';const ph=im.closest('.ph,.sl,.g-it,figure');if(ph)ph.classList.add('noimg');if(im.closest('.hx-slides'))im.remove()}},true);
@@ -679,7 +681,7 @@ mx.addEventListener('mouseleave',()=>hl(null));
 (()=>{const box=document.getElementById('hxs'),dots=document.getElementById('hxd');if(!box)return;
 const HX=['f-rows','f-box','f-wh','f-hand','f-crates2'];
 const UH=(id,w)=>id.startsWith('px:')?`https://images.pexels.com/photos/${id.slice(3)}?auto=compress&cs=tinysrgb&w=${w}`:`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
-const set=(im,id)=>{if(/^f-/.test(id)){im.srcset=`img/img/${id}-640.webp 640w, img/img/${id}-1280.webp 1280w, img/img/${id}-1900.webp 1900w`;im.src=`img/img/${id}-1900.webp`}else{im.srcset=[828,1280,1920,2560,3840].map(w=>`${UH(id,w)} ${w}w`).join(', ');im.src=UH(id,1920)}};
+const set=(im,id)=>{if(/^f-/.test(id)){im.srcset=`${FD(id)}${id}-640.webp 640w, ${FD(id)}${id}-1280.webp 1280w, ${FD(id)}${id}-1900.webp 1900w`;im.src=`${FD(id)}${id}-1900.webp`}else{im.srcset=[828,1280,1920,2560,3840].map(w=>`${UH(id,w)} ${w}w`).join(', ');im.src=UH(id,1920)}};
 const ims=HX.map((id,k)=>{const im=document.createElement('img');im.alt='';im.decoding='async';im.sizes='100vw';im.dataset.id=id;if(k===0){im.fetchPriority='high';set(im,id);im.className='on'}box.appendChild(im);return im});
 dots.innerHTML=HX.map((_,k)=>`<b class="${k?'':'on'}"></b>`).join('');
 let cur=0;const ok=im=>im.isConnected&&im.complete&&im.naturalWidth>0;
@@ -687,7 +689,7 @@ const prep=k=>{const im=ims[k%ims.length];if(im&&!im.getAttribute('src'))set(im,
 const start=()=>{prep(1);prep(2)};if(ims[0].complete)start();else{ims[0].addEventListener('load',start,{once:true});ims[0].addEventListener('error',start,{once:true})}
 setInterval(()=>{if(document.hidden)return;const live=ims.filter(i=>i.isConnected);for(let s=1;s<=ims.length;s++){const k=(cur+s)%ims.length,im=ims[k];if(ok(im)){ims[cur].classList.remove('on');im.classList.add('on');cur=k;dots.querySelectorAll('b').forEach((d,i)=>d.classList.toggle('on',i===k));prep(k+1);prep(k+2);return}else prep(k)}},5500);
 const hp=document.getElementById('hxp');
-const draw=()=>{const F=window.__F;if(!F)return;const t=F.t,esc=F.esc;hp.innerHTML=F.P.map((p,k)=>{const th=/^f-/.test(p.img)?`img/img/${p.img}-640.webp`:p.img.startsWith('px:')?`https://images.pexels.com/photos/${p.img.slice(3)}?auto=compress&cs=tinysrgb&w=160&h=160&fit=crop`:`https://images.unsplash.com/photo-${p.img}?w=160&h=160&q=75&auto=format&fit=crop`;return `<a href="#products" class="${k?'':'top'}"><img src="${th}" alt="" loading="lazy" decoding="async"><span>${k?'':`<small>★ ${esc(t('hx_sp'))}</small>`}${esc(t(p.id+'_n'))}</span></a>`}).join('')};
+const draw=()=>{const F=window.__F;if(!F)return;const t=F.t,esc=F.esc;hp.innerHTML=F.P.map((p,k)=>{const th=/^f-/.test(p.img)?`${FD(p.img)}${p.img}-640.webp`:p.img.startsWith('px:')?`https://images.pexels.com/photos/${p.img.slice(3)}?auto=compress&cs=tinysrgb&w=160&h=160&fit=crop`:`https://images.unsplash.com/photo-${p.img}?w=160&h=160&q=75&auto=format&fit=crop`;return `<a href="#products" class="${k?'':'top'}"><img src="${th}" alt="" loading="lazy" decoding="async"><span>${k?'':`<small>★ ${esc(t('hx_sp'))}</small>`}${esc(t(p.id+'_n'))}</span></a>`}).join('')};
 draw();new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});
 })();
 </script>
